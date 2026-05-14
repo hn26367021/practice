@@ -1,0 +1,2 @@
+#12回VScode練習
+今日はVScodeでGitの練習をします
